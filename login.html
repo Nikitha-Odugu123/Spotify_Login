@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spotify Login</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body{
+        background:#000;
+        color:white;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align:center;
+    }
+
+    .container{
+        width:300px;
+        margin:40px auto;
+    }
+    
+    .spotify-icon{
+        font-size:45px;
+        margin-bottom:20px;
+    }
+
+    h1{
+        font-size:35px;
+        font-weight:700;
+        margin-bottom:20px;
+    }
+
+    label{
+        display:block;
+        text-align:left;
+        margin:10px 0 5px 5px;
+        font-size:14px;
+        color:#ddd;
+    }
+
+   
+    input,
+    .continue-btn,
+    .social-btn{
+        width:100%;
+        height:48px;             
+        font-size:15px;
+    }
+
+    
+    input{
+        padding:0 14px;
+        border-radius:6px;        
+        border:1px solid #333;
+        background:#111;
+        color:white;
+    }
+
+   
+    .continue-btn{
+        background:#1ed760;
+        color:black;
+        font-weight:bold;
+        border:none;
+        border-radius:25px;
+        margin:18px 0;
+        cursor:pointer;
+        transition:0.2s ease;
+        width: 330px;
+    }
+
+    .continue-btn:hover{
+        background:#1fdf64;
+    }
+
+    .line{
+        margin:15px 0;
+        color:#777;
+    }
+
+    
+    .social-btn{
+         
+        background:#111;
+        border:1px solid #333;
+        border-radius:25px;
+        margin:8px 0;
+        cursor:pointer;
+        color:white;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        gap:12px;
+        transition:0.2s ease;
+
+    }
+
+    .social-btn:hover{
+        background:#222;
+        border-color:#555;
+    }
+
+    .social-btn i{
+        font-size:16px;
+        padding-right: 20px;
+    }
+    
+    .bottom-text{
+        margin-top:35px;
+        color:#ccc;
+        font-size:14px;
+    }
+
+    .bottom-text a{
+        color:white;
+        font-weight:bold;
+        text-decoration:none;
+    }
+
+    .bottom-text a:hover{
+        text-decoration:none;
+    }
+    
+    
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <i class="fa-brands fa-spotify spotify-icon"></i>
+
+    <h1>Welcome back</h1>
+
+    <label>Email</label>
+    <input type="email" placeholder="Email">
+
+    <button class="continue-btn">Continue</button>
+
+    <div class="line">or</div>
+
+    <button class="social-btn">
+        <i class="fa-solid fa-mobile-screen-button"></i>
+        Continue with phone number
+    </button>
+
+    <button class="social-btn">
+        <i class="fa-brands fa-google"></i>
+        Continue with Google
+    </button>
+
+    <button class="social-btn">
+        <i class="fa-brands fa-facebook"></i>
+        Continue with Facebook
+    </button>
+
+    <button class="social-btn">
+        <i class="fa-brands fa-apple"></i>
+        Continue with Apple
+    </button>
+
+    <div class="bottom-text">
+        Don't have an account? <br><br>
+        <a href="signup.html">Sign up</a>
+    </div>
+
+</div>
+
+</body>
+</html>
